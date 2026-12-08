@@ -46,9 +46,7 @@ Use the trained model to predict  for a new input value .
 
 ## PROGRAM
 
-### Name: TAMILSELVI I
 
-### Register Number:212224040348
 
 ```
 import torch
